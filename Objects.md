@@ -120,5 +120,11 @@ models for risk factors and outcomes.
 Thus, a Trial object can predict the future state of a Population that represents the standard of care in the USA,
 and the future state of a Population object that represents an intervention with the use of a treatment model.
 
+### Summary
 
+![person](https://github.com/jburke5/microsim/blob/master/docs/img/person.png)
+
+![person-and-population](https://github.com/jburke5/microsim/blob/master/docs/img/person-and-population.png)
+
+![trial-and-population](https://github.com/jburke5/microsim/blob/master/docs/img/trial-and-population.png)
 

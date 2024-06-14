@@ -14,3 +14,5 @@ The [[treatment strategies|Treatment-Strategies]] wiki page can help you learn a
 which are deviations from the standard of care, and how to use them with Trial objects.
 
 If you are interested in learning how to create Person and Population objects, then the [[object factories|Object-Factories]] wiki page may help.
+
+Finally, to see some examples of how Microsim works in practice, you can run the [validation Jupyter notebook](https://github.com/deligkaris/microsimNotebooks/blob/main/nhanesValidation.ipynb) or the [Microsim trial Jupyter notebook](https://github.com/deligkaris/microsimNotebooks/blob/main/how-to-run-a-trial.ipynb).

@@ -1,7 +1,7 @@
 Currently, there are 3 main objects in Microsim: Person objects, Population objects and Trial objects.
 The entire simulation is centered around these 3 objects.
 
-![microsim-objects](https://github.com/deligkaris/microsim/blob/advanceUsingPersonObjects/docs/img/objects.png)
+![microsim-objects](https://github.com/jburke5/microsim/blob/master/docs/img/objects.png)
 
 ### Objects
 Each object includes mainly 3 things: 
@@ -25,7 +25,7 @@ Trial objects are the next highest level object because a Trial object consists 
 
 When a simulation uses the highest level object, a Trial object, then the hierarchy is used by having all Person objects reporting to the Population object they belong to, and a Population object reports to the Trial object it belongs to. A Trial object will not obtain information directly from a Person object.
 
-![object-hierarchy](https://github.com/deligkaris/microsim/blob/advanceUsingPersonObjects/docs/img/hierarchy.png)
+![object-hierarchy](https://github.com/jburke5/microsim/blob/master/docs/img/hierarchy.png)
 
 ### Object States
 The hierarchy of the Person, Population and Trial objects is reflected on the states of these objects.

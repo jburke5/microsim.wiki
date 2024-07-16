@@ -37,6 +37,8 @@ that dictates how the age dynamic risk factor changes one year to the future.
 - Add the new risk factor to either the StaticRiskFactorsType object or the DynamicRiskFactorsType object
 - Add the new risk factor to either the CategoricalRiskFactorsType object or the ContinuousRiskFactorsType object
 - Add the new risk factor to all pop_attributes and variable_types that it applies to (in PopulationFactory)
+- If the new risk factor is a static one:
+    - Add it to the StaticRiskFactorModelRepository._repository dictionary with a value of None (like the rest of the key:value pairs)
 - If the new risk factor is a dynamic one:
     - Add lower and upper bounds for the new risk factor to the RiskModelRepository object
     - Create a model object for it and add it to the DynamicRiskFactorModelRepository._repository dictionary. The new risk factor model will need to have a estimate_next_risk function that returns the value of the risk factor as predicted one year

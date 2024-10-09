@@ -20,4 +20,6 @@ Person objects do not include any models currently.
 Because a Person object's state includes its risk factors, treatments and outcomes, 
 the advance (to the future) function of a Person object requires models for risk factors, treatments and outcomes.
 
+You will find an example of a person's state, functions and models [here](https://github.com/deligkaris/microsimNotebooks/blob/main/introductionToPerson.ipynb).
+
 ![person](https://github.com/jburke5/microsim/blob/master/docs/img/person.png)

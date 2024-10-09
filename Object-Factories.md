@@ -41,4 +41,4 @@ of models.
 For example, the outcome model repository used in a Population must be one that was developed from the same data source
 as the risk factor model repository.
 
-
+You will find an example of how the Person Factory can be used [here](https://github.com/deligkaris/microsimNotebooks/blob/main/introductionToPerson.ipynb).

@@ -25,6 +25,8 @@ It is possible that the data source where the initial Person object information 
 For example, the NHANES data do not include information about PVD and AFIB yet a NHANES Person Object needs this kind of information. 
 In those cases, the person factory can use models to obtain initial estimates of the missing quantities.
 
+You will find an example of how the Person Factory can be used [here](https://github.com/deligkaris/microsimNotebooks/blob/main/introductionToPerson.ipynb).
+
 ### Population Factory
 
 In order to create a Population object, a Pandas Series object and a Population Model Repository are required.
@@ -41,4 +43,4 @@ of models.
 For example, the outcome model repository used in a Population must be one that was developed from the same data source
 as the risk factor model repository.
 
-You will find an example of how the Person Factory can be used [here](https://github.com/deligkaris/microsimNotebooks/blob/main/introductionToPerson.ipynb).
+

@@ -23,5 +23,6 @@ In order to predict the future state of a Population object in a way that repres
 part of the USA care standard, then models for that treatment intervention will need to be provided to the 
 Population object advance function as treatment models.
 
+You will find an example of a population's state, functions and models [here](https://github.com/deligkaris/microsimNotebooks/blob/main/introductionToPopulation.ipynb).
 
 ![person-and-population](https://github.com/jburke5/microsim/blob/master/docs/img/person-and-population.png)

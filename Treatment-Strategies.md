@@ -51,7 +51,8 @@ treatment strategy.
 These two functions may utilize the status of the treatment strategy in their logic, perhaps in a way similar to the 
 blood pressure treatment strategies that currently exist.
 
-
+The new treatment strategy should also be added in the class TreatmentStrategiesType and either in the ContinuousTreatmentStrategiesType or
+the CategoricalTreatmentStrategiesType in treatment.py
 
 
 

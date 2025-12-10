@@ -43,6 +43,9 @@ that dictates how the age dynamic risk factor changes one year to the future.
     - Add lower and upper bounds for the new risk factor to the RiskModelRepository object
     - Create a model object for it and add it to the DynamicRiskFactorModelRepository._repository dictionary. The new risk factor model will need to have a estimate_next_risk function that returns the value of the risk factor as predicted one year
 to the future.
+- The process of obtaining the NHANES Gaussian distributions depends on knowing the set of risk factors so updates might be needed also 
+in the PopulationFactory functions eg in the get_partitioned_nhanes_people function. Once you add the risk factor check if the
+PopulationFactory can return populations based on distributions.
 
 
 
